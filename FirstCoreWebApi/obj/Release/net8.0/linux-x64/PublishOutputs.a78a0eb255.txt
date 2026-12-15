@@ -1,0 +1,7 @@
+D:\dot net core\Practise\FirstCoreWebApi\FirstCoreWebApi\obj\Release\net8.0\linux-x64\PubTmp\Out\FirstCoreWebApi
+D:\dot net core\Practise\FirstCoreWebApi\FirstCoreWebApi\obj\Release\net8.0\linux-x64\PubTmp\Out\appsettings.Development.json
+D:\dot net core\Practise\FirstCoreWebApi\FirstCoreWebApi\obj\Release\net8.0\linux-x64\PubTmp\Out\appsettings.json
+D:\dot net core\Practise\FirstCoreWebApi\FirstCoreWebApi\obj\Release\net8.0\linux-x64\PubTmp\Out\FirstCoreWebApi.dll
+D:\dot net core\Practise\FirstCoreWebApi\FirstCoreWebApi\obj\Release\net8.0\linux-x64\PubTmp\Out\FirstCoreWebApi.deps.json
+D:\dot net core\Practise\FirstCoreWebApi\FirstCoreWebApi\obj\Release\net8.0\linux-x64\PubTmp\Out\FirstCoreWebApi.runtimeconfig.json
+D:\dot net core\Practise\FirstCoreWebApi\FirstCoreWebApi\obj\Release\net8.0\linux-x64\PubTmp\Out\FirstCoreWebApi.pdb

@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dot net core\\Practise\\FirstCoreWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|d:\\dot net core\\practise\\firstcorewebapi\\firstcorewebapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|solutionrelative:firstcorewebapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|d:\\dot net core\\practise\\firstcorewebapi\\firstcorewebapi\\firstcorewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|solutionrelative:firstcorewebapi\\firstcorewebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|d:\\dot net core\\practise\\firstcorewebapi\\firstcorewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|solutionrelative:firstcorewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|d:\\dot net core\\practise\\firstcorewebapi\\firstcorewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|solutionrelative:firstcorewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|d:\\dot net core\\practise\\firstcorewebapi\\firstcorewebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|solutionrelative:firstcorewebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|d:\\dot net core\\practise\\firstcorewebapi\\firstcorewebapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|solutionrelative:firstcorewebapi\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|d:\\dot net core\\practise\\firstcorewebapi\\firstcorewebapi\\firstcorewebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{F5AAFD8D-C6C1-47EC-A512-484E3D13BEB6}|FirstCoreWebApi\\FirstCoreWebApi.csproj|solutionrelative:firstcorewebapi\\firstcorewebapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FirstCoreWebApi",
+              "DocumentMoniker": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\FirstCoreWebApi.csproj",
+              "RelativeDocumentMoniker": "FirstCoreWebApi\\FirstCoreWebApi.csproj",
+              "ToolTip": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\FirstCoreWebApi.csproj",
+              "RelativeToolTip": "FirstCoreWebApi\\FirstCoreWebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-15T00:01:16.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "FirstCoreWebApi\\appsettings.json",
+              "ToolTip": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\appsettings.json",
+              "RelativeToolTip": "FirstCoreWebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T00:01:06.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "FirstCoreWebApi\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "FirstCoreWebApi\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T23:56:40.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "FirstCoreWebApi\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "FirstCoreWebApi\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T05:14:59.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FirstCoreWebApi.http",
+              "DocumentMoniker": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\FirstCoreWebApi.http",
+              "RelativeDocumentMoniker": "FirstCoreWebApi\\FirstCoreWebApi.http",
+              "ToolTip": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\FirstCoreWebApi.http",
+              "RelativeToolTip": "FirstCoreWebApi\\FirstCoreWebApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-02-15T05:14:53.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "FirstCoreWebApi\\WeatherForecast.cs",
+              "ToolTip": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\WeatherForecast.cs",
+              "RelativeToolTip": "FirstCoreWebApi\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T05:14:47.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "FirstCoreWebApi\\Program.cs",
+              "ToolTip": "D:\\dot net core\\Practise\\FirstCoreWebApi\\FirstCoreWebApi\\Program.cs",
+              "RelativeToolTip": "FirstCoreWebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T05:14:38.543Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
