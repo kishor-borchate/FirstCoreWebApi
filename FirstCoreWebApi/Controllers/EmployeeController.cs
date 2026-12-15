@@ -8,7 +8,7 @@ namespace FirstCoreWebApi.Controllers
     public class EmployeeController : ControllerBase
     {
         [HttpGet]
-        public IActionResult GetEmployees()
+        public IActionResult Get()
         {
             var employees = new[]
             {
